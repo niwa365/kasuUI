@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>平和</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>カスのUIカスUI</h1>
+        <p class="subtitle">入力フォーム</p>
+
+        <div class="form-section">
+            <div class="form-group">
+                <label class="form-label">名前（漢字）</label>
+                <input type="text" id="name-kanji" class="form-input" >
+            </div>
+            <div class="form-group">
+                <label class="form-label">ふりがな（半角カタカナ）</label>
+                <input type="text" id="name-kana" class="form-input" >
+            </div>
+            <div class="form-group">
+                <label class="form-label">電話番号</label>
+                <div class="phone-slider-container">
+                    <input type="range" id="phone-slider" class="phone-slider" min="0" max="9999999999" value="0" step="1">
+                    <div class="phone-display" id="phone-display">000-0000-0000</div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">生年月日</label>
+                <div class="date-inputs">
+                    <select id="birth-year" class="date-select">
+                        <option value="">年</option>
+                    </select>
+                    <span class="date-separator">年</span>
+                    <select id="birth-month" class="date-select">
+                        <option value="">月</option>
+                    </select>
+                    <span class="date-separator">月</span>
+                    <select id="birth-day" class="date-select">
+                        <option value="">日</option>
+                    </select>
+                    <span class="date-separator">日</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="options-grid">
+            <div class="option" id="opt-male">
+                <label class="switch-label">
+                    <span class="label-text">男性</span>
+                    <div class="switch">
+                        <input type="checkbox" id="male">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-female">
+                <label class="switch-label">
+                    <span class="label-text">女性</span>
+                    <div class="switch">
+                        <input type="checkbox" id="female">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-adult">
+                <label class="switch-label">
+                    <span class="label-text">日本国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="adult">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-good">
+                <label class="switch-label">
+                    <span class="label-text">非国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="good">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-male-adult">
+                <label class="switch-label">
+                    <span class="label-text">男性 ∧ 日本国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="male-adult">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-male-good">
+                <label class="switch-label">
+                    <span class="label-text">男性 ∧ 非国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="male-good">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-female-adult">
+                <label class="switch-label">
+                    <span class="label-text">女性 ∧ 日本国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="female-adult">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="option" id="opt-female-good">
+                <label class="switch-label">
+                    <span class="label-text">女性 ∧ 非国民</span>
+                    <div class="switch">
+                        <input type="checkbox" id="female-good">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
